@@ -7,7 +7,7 @@ import CreateOrder from "./pages/creator/CreateOrder";
 import MyOrders from "./pages/creator/MyOrders";
 import OrderDetails from "./pages/creator/OrderDetails";
 import EditOrder from "./pages/creator/EditOrder";
-
+import Register from "./pages/Register";
 import PurchaserDashboard from "./pages/purchaser/Dashboard";
 import SubmittedOrders from "./pages/purchaser/SubmittedOrders";
 import PurchaserOrderDetails from "./pages/purchaser/OrderDetails";
@@ -99,6 +99,10 @@ function App() {
                  <PurchaserOrderDetails />
              </ProtectedRoute>
               }
+            />
+            <Route
+                path="/register"
+                element={<Register />}
             />
 
         </Routes>

@@ -7,7 +7,7 @@ import {
     Box,
     Alert
 } from "@mui/material";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import AuthService from "../services/AuthService";
 import { useAuth } from "../context/AuthContext";
 
@@ -142,6 +142,28 @@ function Login() {
                     </Button>
 
                 </form>
+
+                <Typography
+                    align="center"
+                    sx={{ mt: 3 }}
+                >
+
+                    Don't have an account?{" "}
+
+                    <Link
+                        to="/register"
+                        style={{
+                            textDecoration: "none",
+                            color: "#1976d2",
+                            fontWeight: "bold"
+                        }}
+                    >
+
+                        Register
+
+                    </Link>
+
+                </Typography>
 
             </Paper>
 
